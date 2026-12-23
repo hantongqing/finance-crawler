@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金融市场数据报表</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container { max-width: 1400px; margin: 0 auto; }
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .timestamp {
+            text-align: center;
+            color: #888;
+            margin-bottom: 30px;
+        }
+        .section {
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .section h2 {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid rgba(255,255,255,0.1);
+        }
+        .emoji { font-size: 1.2em; margin-right: 10px; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        th {
+            background: rgba(255,255,255,0.1);
+            font-weight: 600;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        tr:hover { background: rgba(255,255,255,0.05); }
+        .positive { color: #00ff88; }
+        .negative { color: #ff4757; }
+        .news-item {
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        .news-title { font-size: 1em; margin-bottom: 5px; }
+        .news-meta { color: #888; font-size: 0.85em; }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            font-size: 0.9em;
+        }
+        @media (max-width: 768px) {
+            table { font-size: 0.85em; }
+            th, td { padding: 8px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 金融市场数据报表</h1>
+        <p class="timestamp">生成时间：2026-12-23 18:31:51</p>
+
+        
+
+        
+
+        
+        <div class="section">
+            <h2><span class="emoji">🇺🇸</span>美股热门股票</h2>
+            <table>
+                <tr>
+                    <th>代码</th>
+                    <th>名称</th>
+                    <th>最新价</th>
+                    <th>涨跌幅</th>
+                    <th>涨跌额</th>
+                    <th>成交量</th>
+                </tr>
+                
+                <tr>
+                    <td>AAPL</td>
+                    <td>Apple Inc.</td>
+                    <td>$342.37</td>
+                    <td class="positive">+0.24%</td>
+                    <td>$+0.83</td>
+                    <td>8126903</td>
+                </tr>
+                
+                <tr>
+                    <td>GOOGL</td>
+                    <td>Alphabet Inc.</td>
+                    <td>$288.76</td>
+                    <td class="negative">-0.40%</td>
+                    <td>$-1.16</td>
+                    <td>8192706</td>
+                </tr>
+                
+                <tr>
+                    <td>MSFT</td>
+                    <td>Microsoft Corporation</td>
+                    <td>$458.42</td>
+                    <td class="negative">-0.11%</td>
+                    <td>$-0.49</td>
+                    <td>5290699</td>
+                </tr>
+                
+                <tr>
+                    <td>AMZN</td>
+                    <td>Amazon.com, Inc.</td>
+                    <td>$271.99</td>
+                    <td class="negative">-0.31%</td>
+                    <td>$-0.84</td>
+                    <td>10450648</td>
+                </tr>
+                
+                <tr>
+                    <td>NVDA</td>
+                    <td>NVIDIA Corporation</td>
+                    <td>$138.79</td>
+                    <td class="positive">+2.86%</td>
+                    <td>$+3.86</td>
+                    <td>119368482</td>
+                </tr>
+                
+                <tr>
+                    <td>TSLA</td>
+                    <td>Tesla, Inc.</td>
+                    <td>$393.90</td>
+                    <td class="positive">+0.44%</td>
+                    <td>$+1.74</td>
+                    <td>13723329</td>
+                </tr>
+                
+                <tr>
+                    <td>META</td>
+                    <td>Meta Platforms, Inc.</td>
+                    <td>$729.71</td>
+                    <td class="negative">-0.32%</td>
+                    <td>$-2.33</td>
+                    <td>4783817</td>
+                </tr>
+                
+            </table>
+        </div>
+        
+
+        
+        <div class="section">
+            <h2><span class="emoji">₿</span>加密货币</h2>
+            <table>
+                <tr>
+                    <th>名称</th>
+                    <th>代码</th>
+                    <th>价格(USD)</th>
+                    <th>24h涨跌</th>
+                    <th>7d涨跌</th>
+                    <th>市值(亿)</th>
+                    <th>24h成交量(亿)</th>
+                </tr>
+                
+                <tr>
+                    <td>Bitcoin</td>
+                    <td>BTC</td>
+                    <td>$46,899.00</td>
+                    <td class="positive">+3.90%</td>
+                    <td class="positive">+9.36%</td>
+                    <td>$9,438</td>
+                    <td>$342</td>
+                </tr>
+                
+                <tr>
+                    <td>Ethereum</td>
+                    <td>ETH</td>
+                    <td>$1,509.87</td>
+                    <td class="positive">+2.97%</td>
+                    <td class="positive">+15.27%</td>
+                    <td>$1,847</td>
+                    <td>$118</td>
+                </tr>
+                
+                <tr>
+                    <td>BNB</td>
+                    <td>BNB</td>
+                    <td>$451.26</td>
+                    <td class="positive">+2.07%</td>
+                    <td class="positive">+7.69%</td>
+                    <td>$593</td>
+                    <td>$5</td>
+                </tr>
+                
+                <tr>
+                    <td>XRP</td>
+                    <td>XRP</td>
+                    <td>$0.77</td>
+                    <td class="positive">+4.31%</td>
+                    <td class="positive">+6.08%</td>
+                    <td>$491</td>
+                    <td>$16</td>
+                </tr>
+                
+                <tr>
+                    <td>Solana</td>
+                    <td>SOL</td>
+                    <td>$59.58</td>
+                    <td class="positive">+4.21%</td>
+                    <td class="positive">+9.68%</td>
+                    <td>$355</td>
+                    <td>$33</td>
+                </tr>
+                
+                <tr>
+                    <td>Cardano</td>
+                    <td>ADA</td>
+                    <td>$0.13</td>
+                    <td class="positive">+3.49%</td>
+                    <td class="positive">+7.35%</td>
+                    <td>$48</td>
+                    <td>$4</td>
+                </tr>
+                
+            </table>
+        </div>
+        
+
+        
+        <div class="section">
+            <h2><span class="emoji">📊</span>基金净值</h2>
+            <table>
+                <tr>
+                    <th>基金代码</th>
+                    <th>最新净值</th>
+                    <th>涨跌幅</th>
+                    <th>净值日期</th>
+                </tr>
+                
+                <tr>
+                    <td>161725</td>
+                    <td>0.6216</td>
+                    <td class="negative">-0.30%</td>
+                    <td>2026-12-23</td>
+                </tr>
+                
+                <tr>
+                    <td>161726</td>
+                    <td>0.3616</td>
+                    <td class="negative">-1.07%</td>
+                    <td>2026-12-23</td>
+                </tr>
+                
+                <tr>
+                    <td>005827</td>
+                    <td>1.3787</td>
+                    <td class="positive">+0.33%</td>
+                    <td>2026-12-23</td>
+                </tr>
+                
+                <tr>
+                    <td>003834</td>
+                    <td>2.1970</td>
+                    <td class="negative">-1.48%</td>
+                    <td>2026-12-23</td>
+                </tr>
+                
+                <tr>
+                    <td>110011</td>
+                    <td>4.1761</td>
+                    <td class="positive">+0.95%</td>
+                    <td>2026-12-23</td>
+                </tr>
+                
+            </table>
+        </div>
+        
+
+        
+        <div class="section">
+            <h2><span class="emoji">💱</span>外汇汇率</h2>
+            <table>
+                <tr>
+                    <th>货币对</th>
+                    <th>汇率</th>
+                    <th>更新时间</th>
+                </tr>
+                
+                <tr>
+                    <td>USD/CNY</td>
+                    <td>6.7100</td>
+                    <td>2026-12-23</td>
+                </tr>
+                
+                <tr>
+                    <td>EUR/USD</td>
+                    <td>1.0700</td>
+                    <td>2026-12-23</td>
+                </tr>
+                
+                <tr>
+                    <td>GBP/USD</td>
+                    <td>1.2800</td>
+                    <td>2026-12-23</td>
+                </tr>
+                
+                <tr>
+                    <td>USD/JPY</td>
+                    <td>161.6400</td>
+                    <td>2026-12-23</td>
+                </tr>
+                
+                <tr>
+                    <td>AUD/USD</td>
+                    <td>0.6500</td>
+                    <td>2026-12-23</td>
+                </tr>
+                
+            </table>
+        </div>
+        
+
+        
+        <div class="section">
+            <h2><span class="emoji">📰</span>最新财经新闻</h2>
+            
+            <div class="news-item">
+                <div class="news-title">美国5年期通胀保值国债发行需求良好 中标收益率为2.712%</div>
+                <div class="news-meta">环球市场播报 · 2026-12-23 18:31</div>
+            </div>
+            
+            <div class="news-item">
+                <div class="news-title">芬兰空军在本国领空击落疑似无人机或导弹 为上世纪40年代以来首次</div>
+                <div class="news-meta">环球市场播报 · 2026-12-23 17:59</div>
+            </div>
+            
+            <div class="news-item">
+                <div class="news-title">欧洲股市连续第五天上涨 油价下跌推动周期性板块走强</div>
+                <div class="news-meta">环球市场播报 · 2026-12-23 17:33</div>
+            </div>
+            
+            <div class="news-item">
+                <div class="news-title">欧洲债市：欧洲债券连续第三天走低</div>
+                <div class="news-meta">环球市场播报 · 2026-12-23 17:12</div>
+            </div>
+            
+            <div class="news-item">
+                <div class="news-title">美国参议员要求审查联邦统计机构 指特朗普政府损害经济数据公信力</div>
+                <div class="news-meta">环球市场播报 · 2026-12-23 17:07</div>
+            </div>
+            
+            <div class="news-item">
+                <div class="news-title">美股金属与铀ETF上涨</div>
+                <div class="news-meta">环球市场播报 · 2026-12-23 17:03</div>
+            </div>
+            
+            <div class="news-item">
+                <div class="news-title">宏观研究委员会：股市将继续震荡</div>
+                <div class="news-meta">环球市场播报 · 2026-12-23 17:02</div>
+            </div>
+            
+            <div class="news-item">
+                <div class="news-title">Tastrytrade出现短暂服务中断，交易访问暂时受阻</div>
+                <div class="news-meta">环球市场播报 · 2026-12-23 17:00</div>
+            </div>
+            
+            <div class="news-item">
+                <div class="news-title">OpenAI的写诗智能体证明：机器人在这件小事上并不比我们高明</div>
+                <div class="news-meta">环球市场播报 · 2026-12-23 16:59</div>
+            </div>
+            
+            <div class="news-item">
+                <div class="news-title">阿联酋“间谍酋长”在国会调查前放弃特朗普加密项目49%股权</div>
+                <div class="news-meta">环球市场播报 · 2026-12-23 16:57</div>
+            </div>
+            
+        </div>
+        
+
+        <div class="footer">
+            <p>数据来源：新浪财经、Yahoo Finance、CoinGecko、ExchangeRate-API</p>
+            <p>⚠️ 数据仅供参考，投资需谨慎</p>
+        </div>
+    </div>
+</body>
+</html>
+    
